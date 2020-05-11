@@ -81,4 +81,4 @@ These are the core principles of the Progressive Enhancement strategy:
 * Enhanced behaviour is provided by externally linked JavaScript.
 
 ### Information came from the following source
-Dubey, P. (2018, November 7). What is Progressive Enhancement, and why it matters. Retrieved May 11, 2020, from [https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/](https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/)## # 
+Dubey, P. (2018, November 7). What is Progressive Enhancement, and why it matters. Retrieved May 11, 2020, from [https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/](https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/)
