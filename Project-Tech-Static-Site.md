@@ -1,6 +1,6 @@
 # Project Tech Static Site
 
-# HTML Breakdown
+## HTML Breakdown
 
 To give myself a kind of head up, I decided to make an HTML breakdown, so that I would know which static pages I had to create for my feature. This was very easy to do, and the HTML breakdown turned out like this:
 
@@ -14,4 +14,4 @@ I created three static web pages with a little bit of representational CSS. It i
 
 You can look at the three static web pages using this link:
 
-More to come
+[Static Pages](https://project-tech-static.now.sh/)
