@@ -8,7 +8,7 @@ After a lot of brainstorming I came to the conclusion I wanted to do something f
 
 ## The Job Story
 
-**When I** match with somebody new, **I want to** see their favorite books, **So I can** know what to talk about and know if we have a common interest.
+**When I** open the app and see I have a new match with somebody, **I immediately want to** get an overview of their favorite books, **So I can** know what to talk about and know if we have a common interest.
 
 ## The User Flow
 
