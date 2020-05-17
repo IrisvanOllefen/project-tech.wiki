@@ -14,4 +14,4 @@ After a lot of brainstorming I came to the conclusion I wanted to do something f
 
 Instead of making one wireflow and one wireframe, I decided to combine these two into a user flow. This is Bob's user flow after matching with Allison.
 
-![User Flow](https://github.com/IrisvanOllefen/project-tech/blob/master/images/Wireframe_Flow%20-%20Dating%20app.jpg)
+![User Flow](https://github.com/IrisvanOllefen/project-tech/blob/master/images/wireframe_datingapp.jpg)
