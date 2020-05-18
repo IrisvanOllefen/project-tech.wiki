@@ -1,6 +1,34 @@
-# Project Tech
-## Research
+__Project Tech__
 
-# Backend Development 
-## Research
+- [Benchmark](https://github.com/IrisvanOllefen/project-tech/wiki/Project-Tech---Benchmark)
+- [Styleguide](https://github.com/IrisvanOllefen/project-tech/wiki/Project-Tech---Styleguide)
+- [Write, Sketch and Design](https://github.com/IrisvanOllefen/project-tech/wiki/Project-Tech----Write,-Sketch-and-Design)
+- [Static Site v1](https://github.com/IrisvanOllefen/project-tech/wiki/Project-Tech-Static-Site)
+- Static Site v2 _coming soon_
 
+__Backend Development__                        
+                    
+Theory
+
+- [Week 1](https://github.com/IrisvanOllefen/project-tech/wiki/Backend-Theory-Week-1)
+- [Week 2](https://github.com/IrisvanOllefen/project-tech/wiki/Backend-Theory-Week-2)
+
+Playground
+
+- [Workshopper Expressworks](https://github.com/IrisvanOllefen/project-tech/wiki/Backend-Playground---Workshopper)
+
+Exercises
+
+- [Package](https://github.com/IrisvanOllefen/project-tech/wiki/Backend-Exercise:-Package)
+- [Serve](https://github.com/IrisvanOllefen/project-tech/wiki/Backend-Exercise:-Serve)
+- [Query](https://github.com/IrisvanOllefen/project-tech/wiki/Backend-Exercise:-Query)
+- [Templating](https://github.com/IrisvanOllefen/project-tech/wiki/Backend-Exercise:-Templating)
+
+__Frontend Development__                        
+                    
+Theory
+
+- [Eloquent JavaScript Chapter 13 and 14](https://github.com/IrisvanOllefen/project-tech/wiki/Frontend---Eloquent-JavaScript-Chapter-13-14)
+- [Eloquent JavaScript Chapter 15](https://github.com/IrisvanOllefen/project-tech/wiki/Frontend---Eloquent-JavaScript-Chapter-15)
+- [Eloquent JavaScript Chapter 18](https://github.com/IrisvanOllefen/project-tech/wiki/Frontend---Eloquent-JavaScript-Chapter-18)
+- [Desk Research about Progressive Enhancement](https://github.com/IrisvanOllefen/project-tech/wiki/Frontend---Desk-Research:-Progressive-Enhancement)
