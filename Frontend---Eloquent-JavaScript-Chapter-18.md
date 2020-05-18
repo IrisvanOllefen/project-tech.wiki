@@ -96,3 +96,6 @@ You can read a file using the `FileReader` object. You can also register a `"loa
 ### Storing Data Client-Side
 
 If you need your application to remember data in between sessions, you can not use JavaScript bindings, because those will get deleted every time you close the page. There is a `localStorage` object that can be used to store data. This one survives page reloads. It allows you to file names under string values.
+
+### Source 
+Haverbeke, M. (2018b). Eloquent JavaScript, 3rd Edition (3rd Edition). Amsterdam, Netherlands: Amsterdam University Press.
