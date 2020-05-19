@@ -4,6 +4,7 @@ __Project Tech__
 - [Styleguide](https://github.com/IrisvanOllefen/project-tech/wiki/Project-Tech---Styleguide)
 - [Write, Sketch and Design](https://github.com/IrisvanOllefen/project-tech/wiki/Project-Tech----Write,-Sketch-and-Design)
 - [Static Site](https://github.com/IrisvanOllefen/project-tech/wiki/Project-Tech-Static-Site)
+- [Technical Research (not done)](https://github.com/IrisvanOllefen/project-tech/wiki/Project-Tech---Technical-Research)
 
 __Backend Development__                        
                     
