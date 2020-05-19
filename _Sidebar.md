@@ -3,8 +3,7 @@ __Project Tech__
 - [Benchmark](https://github.com/IrisvanOllefen/project-tech/wiki/Project-Tech---Benchmark)
 - [Styleguide](https://github.com/IrisvanOllefen/project-tech/wiki/Project-Tech---Styleguide)
 - [Write, Sketch and Design](https://github.com/IrisvanOllefen/project-tech/wiki/Project-Tech----Write,-Sketch-and-Design)
-- [Static Site v1](https://github.com/IrisvanOllefen/project-tech/wiki/Project-Tech-Static-Site)
-- Static Site v2 _coming soon_
+- [Static Site](https://github.com/IrisvanOllefen/project-tech/wiki/Project-Tech-Static-Site)
 
 __Backend Development__                        
                     
