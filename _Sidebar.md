@@ -6,6 +6,7 @@ __Project Tech__
 - [Static Site](https://github.com/IrisvanOllefen/project-tech/wiki/Project-Tech-Static-Site)
 - [Technical Research (not done)](https://github.com/IrisvanOllefen/project-tech/wiki/Project-Tech---Technical-Research)
 - [Research on Linting](https://github.com/IrisvanOllefen/project-tech/wiki/Project-Tech---Linting-(Research))
+- [Requirements List](https://github.com/IrisvanOllefen/project-tech/wiki/Project---Requirements-List)
 
 __Backend Development__                        
                     
