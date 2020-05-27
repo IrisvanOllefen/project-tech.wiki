@@ -33,7 +33,8 @@ Theory
 - [Eloquent JavaScript Chapter 15](https://github.com/IrisvanOllefen/project-tech/wiki/Frontend---Eloquent-JavaScript-Chapter-15)
 - [Eloquent JavaScript Chapter 18](https://github.com/IrisvanOllefen/project-tech/wiki/Frontend---Eloquent-JavaScript-Chapter-18)
 - [Desk Research about Progressive Enhancement](https://github.com/IrisvanOllefen/project-tech/wiki/Frontend---Desk-Research:-Progressive-Enhancement)                 
-- [Research about Looping](https://github.com/IrisvanOllefen/project-tech/wiki/Frontend---Research:-Looping)                    
+- [Research about Looping](https://github.com/IrisvanOllefen/project-tech/wiki/Frontend---Research:-Looping)  
+- [Research about Higher Order Functions](https://github.com/IrisvanOllefen/project-tech/wiki/Frontend---Research:-Higher-Order-Functions)                  
 
 Exercises
 - [Mouseover Exercise](https://github.com/IrisvanOllefen/project-tech/wiki/Frontend-Development---Mouseover)
