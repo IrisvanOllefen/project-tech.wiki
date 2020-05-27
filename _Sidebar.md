@@ -5,6 +5,7 @@ __Project Tech__
 - [Write, Sketch and Design](https://github.com/IrisvanOllefen/project-tech/wiki/Project-Tech----Write,-Sketch-and-Design)
 - [Static Site](https://github.com/IrisvanOllefen/project-tech/wiki/Project-Tech-Static-Site)
 - [Technical Research (not done)](https://github.com/IrisvanOllefen/project-tech/wiki/Project-Tech---Technical-Research)
+- [Research on Linting](https://github.com/IrisvanOllefen/project-tech/wiki/Project-Tech---Linting-(Research))
 
 __Backend Development__                        
                     
