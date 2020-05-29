@@ -15,6 +15,7 @@ Theory
 - [Week 1](https://github.com/IrisvanOllefen/project-tech/wiki/Backend-Theory-Week-1)
 - [Week 2](https://github.com/IrisvanOllefen/project-tech/wiki/Backend-Theory-Week-2)
 - [Week 3](https://github.com/IrisvanOllefen/project-tech/wiki/Backend---Theory-Week-3)
+- [Database Research](https://github.com/IrisvanOllefen/project-tech/wiki/Backend---Database-Research)
 
 Playground
 
