@@ -26,14 +26,14 @@ These are quite easy. The Auto Close Tag just automatically closes a tag you hav
 ### Material Icon Theme
 I like these icons a lot. They change the icons of your workspace files to the icons of the actual material/logo. For me, it makes files easier to find and also adds quite some organization to my workspace, especially when working with bigger directories with quite some files and folders inside.
 
-*image here*
+![material icon theme](https://github.com/IrisvanOllefen/project-tech/blob/master/images/Schermafbeelding%202020-05-30%20om%2022.29.36.png)
 
 [Material Icon Theme in Marketplace](https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme)
 
 ### One Dark Pro
 I have been using this theme for a little while now, and I prefer it over the standard dark themes VSCode offers. I find that the contrast of the standard themes is a little too much for me. The One Dark Pro theme has a little more grey in the background and the colored text/code lines makes a good contrast which is not too extreme.
 
-*image here*
+![one dark pro theme](https://github.com/IrisvanOllefen/project-tech/blob/master/images/Schermafbeelding%202020-05-30%20om%2022.30.18.png)
 
 [One Dark Pro Theme in Marketplace](https://marketplace.visualstudio.com/items?itemName=zhuangtongfa.Material-theme)
 
@@ -72,14 +72,14 @@ bodyParser makes life with things like forms easier. It is considered a body par
 [body-parser on npm](https://www.npmjs.com/package/body-parser)
 
 #### express-sessions
-Since I wanted to incorporate sessions in to my application, I wanted and also kind of had to work with sessions. There is a package for this which makes sessions possible within express. 
+Since I wanted to incorporate sessions in to my application, I downloaded a package which makes working with sessions possible and pretty simple. It works with cookies and you can simply access session data by using the property `req.session`.
 
+[express-session on npm](https://www.npmjs.com/package/express-session)
 
 ## Templating Engines
 
 For backend, I did a little bit of research about templating engines and really liked how Handlebars worked. I will probably need a templating engine in my project, so I'll use handlebars for this part of my code.
 Here is a link to the page about handlebars I made for backend. [Research](https://github.com/IrisvanOllefen/project-tech/wiki/Backend-Exercise:-Templating)
-
 
 **(1)** Contributors to Node.js. (n.d.). An Introduction to Node.js. Retrieved May 30, 2020, from https://nodejs.dev/learn
 **(2)** ExpressJS. (n.d.). Express - Node.js web application framework. Retrieved May 30, 2020, from https://expressjs.com/
