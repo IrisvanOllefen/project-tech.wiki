@@ -81,5 +81,5 @@ Since I wanted to incorporate sessions in to my application, I downloaded a pack
 For backend, I did a little bit of research about templating engines and really liked how Handlebars worked. I will probably need a templating engine in my project, so I'll use handlebars for this part of my code.
 Here is a link to the page about handlebars I made for backend. [Research](https://github.com/IrisvanOllefen/project-tech/wiki/Backend-Exercise:-Templating)
 
-**(1)** Contributors to Node.js. (n.d.). An Introduction to Node.js. Retrieved May 30, 2020, from https://nodejs.dev/learn
+**(1)** Contributors to Node.js. (n.d.). An Introduction to Node.js. Retrieved May 30, 2020, from https://nodejs.dev/learn                                          
 **(2)** ExpressJS. (n.d.). Express - Node.js web application framework. Retrieved May 30, 2020, from https://expressjs.com/
