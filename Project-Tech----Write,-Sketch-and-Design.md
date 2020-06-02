@@ -8,10 +8,10 @@ After a lot of brainstorming I came to the conclusion I wanted to do something f
 
 ## The Job Story
 
-**When I** open the app and see I have a new match with somebody, **I immediately want to** get an overview of their favorite books, **So I can** know what to talk about and know if we have a common interest.
+**When I** have a new favorite book or am currently reading a different book, **I want to** change that on my profile, **so I can** find people with the same interests.
 
 ## The User Flow
 
-Instead of making one wireflow and one wireframe, I decided to combine these two into a user flow. This is Bob's user flow after matching with Allison.
+Instead of making one wireflow and one wireframe, I decided to combine these two into a user flow. This is Bob's user flow whilst editing a few things on his profile
 
-![User Flow](https://github.com/IrisvanOllefen/project-tech/blob/master/images/wireframe_datingapp.jpg)
+![User Flow](https://github.com/IrisvanOllefen/project-tech/blob/master/images/UserFlowV2.jpg)
