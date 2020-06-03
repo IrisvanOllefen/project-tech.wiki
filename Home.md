@@ -1,6 +1,6 @@
 # Welcome to my Wiki of Project Tech
 
-## Please check out the side bar which contains all the research, exercises and more.
+Please check out the side bar which contains all the research, exercises and more.
 
 ## Visit my feature
 
