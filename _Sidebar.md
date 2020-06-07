@@ -12,9 +12,9 @@ __Backend Development__
                     
 Theory
 
-- [Week 1](https://github.com/IrisvanOllefen/project-tech/wiki/Backend-Theory-Week-1)
-- [Week 2](https://github.com/IrisvanOllefen/project-tech/wiki/Backend-Theory-Week-2)
-- [Week 3](https://github.com/IrisvanOllefen/project-tech/wiki/Backend---Theory-Week-3)
+- [Introductions, Fundamentals & The V8 Engine](https://github.com/IrisvanOllefen/project-tech/wiki/Backend-Theory-Week-1)
+- [Difference between frontend & backend & What is `request` and `response`?](https://github.com/IrisvanOllefen/project-tech/wiki/Backend-Theory-Week-2)
+- [Express Middleware](https://github.com/IrisvanOllefen/project-tech/wiki/Backend---Theory-Week-3)
 - [Database Research](https://github.com/IrisvanOllefen/project-tech/wiki/Backend---Database-Research)
 
 Playground
